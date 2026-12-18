@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="reboot"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_reboot"
+        android:shortcutShortLabel="@string/reboot"
+        android:shortcutLongLabel="@string/reboot_long">
+        <intent
+            android:action="com.seclab.wrtpower.REBOOT"
+            android:targetPackage="com.seclab.wrtpower"
+            android:targetClass="com.seclab.wrtpower.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="poweroff"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_poweroff"
+        android:shortcutShortLabel="@string/poweroff"
+        android:shortcutLongLabel="@string/poweroff_long">
+        <intent
+            android:action="com.seclab.wrtpower.POWEROFF"
+            android:targetPackage="com.seclab.wrtpower"
+            android:targetClass="com.seclab.wrtpower.MainActivity" />
+    </shortcut>
+</shortcuts>
