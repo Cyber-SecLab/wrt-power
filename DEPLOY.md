@@ -1,5 +1,7 @@
 # 编译与部署文档 (DEPLOY)
 
+[English](DEPLOY_EN.md) | 简体中文
+
 本文档介绍如何从源码编译 **WrtPower** 的 Android APK，并将其部署安装到手机设备。
 
 ---

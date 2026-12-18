@@ -1,5 +1,7 @@
 # WrtPower（路由器电源控制）
 
+[English](README_EN.md) | 简体中文
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-green.svg)](app/build.gradle.kts)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0-purple.svg)](build.gradle.kts)
@@ -98,9 +100,11 @@ wrt-power/
 ├── build.gradle.kts                        # 顶层 Gradle 配置
 ├── settings.gradle.kts
 ├── gradle.properties
-├── DEPLOY.md                               # 编译与部署文档
+├── DEPLOY.md                               # 编译与部署文档（中文）
+├── DEPLOY_EN.md                            # 编译与部署文档（English）
 ├── LICENSE                                 # MIT 许可证
-└── README.md
+├── README.md                               # 项目说明（中文）
+└── README_EN.md                            # 项目说明（English）
 ```
 
 ---
